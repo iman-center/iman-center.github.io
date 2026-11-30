@@ -1,0 +1,25 @@
+{
+  "daylightSaving": "seasonal",
+  "apps": {
+    "android": {
+      "latest": 9,
+      "url": "https://play.google.com/store/apps/details?id=com.github.imancenter"
+    }
+  },
+  "schedules": [
+    {
+      "from": "2026-11-01",
+      "iqama": {
+        "Fajr": { "standard": "+20", "daylight": "+20" },
+        "Dhuhr": { "standard": "12:30 PM", "daylight": "01:30 PM" },
+        "Asr": { "standard": "03:00 PM", "daylight": "+10" },
+        "Maghrib": { "standard": "+10", "daylight": "+10" },
+        "Isha": { "standard": "+10", "daylight": "+10" }
+      },
+      "khutbas": {
+        "First Khutba": "12:30 PM",
+        "Second Khutba": "01:30 PM"
+      }
+    }
+  ]
+}
